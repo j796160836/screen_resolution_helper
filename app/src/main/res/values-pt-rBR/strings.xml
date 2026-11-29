@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Densidade de tela</string>
+
+    <string name="status_title">Status do dispositivo</string>
+    <string name="status_permission">Permissão</string>
+    <string name="status_current">Densidade atual</string>
+    <string name="status_default">Densidade padrão</string>
+    <string name="status_resolution">Resolução</string>
+    <string name="status_sw">Menor largura</string>
+    <string name="backend_adb">✅ Permissão via ADB</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ Sem permissão</string>
+
+    <string name="grant_explain">Alterar a densidade da tela requer uma permissão do sistema. Sem root, execute este comando uma vez pelo computador via ADB:</string>
+    <string name="grant_steps">Etapas: Configurações → Opções do desenvolvedor → ativar Depuração USB (ou depuração sem fio, depois adb connect &lt;IP do dispositivo&gt;:5555) → executar o comando acima no computador → voltar e tocar em \"Detectar novamente\". A permissão sobrevive à reinicialização e só é perdida se o app for desinstalado.</string>
+    <string name="copy_command">Copiar comando</string>
+    <string name="copied">Copiado</string>
+    <string name="redetect">Detectar novamente</string>
+
+    <string name="adjust_title">Ajustar densidade</string>
+    <string name="preview_sw">Menor largura após aplicar ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">Padrão %1$d</string>
+    <string name="apply">Aplicar</string>
+    <string name="reset_default">Restaurar padrão</string>
+
+    <string name="layout_phone">layout de celular</string>
+    <string name="layout_small_tablet">layout de tablet pequeno</string>
+    <string name="layout_tablet">layout de tablet</string>
+
+    <string name="boot_title">Aplicar na inicialização</string>
+    <string name="boot_switch">Reaplicar automaticamente a densidade confirmada ao inicializar</string>
+    <string name="boot_need_permission">Conceda a permissão primeiro.</string>
+    <string name="boot_no_target">Nenhuma densidade confirmada ainda. Aplique uma e toque em \"Manter\" para salvá-la.</string>
+    <string name="boot_target">Aplicado na inicialização: %1$d dpi</string>
+
+    <string name="confirm_title">Manter esta configuração?</string>
+    <string name="confirm_body">%1$d dpi aplicados. Será revertido automaticamente em %2$d s a menos que você toque em \"Manter\".</string>
+    <string name="keep">Manter</string>
+    <string name="revert">Reverter</string>
+
+    <string name="error_title">Falha ao aplicar</string>
+    <string name="input_title">Inserir densidade</string>
+    <string name="input_range">Intervalo %1$d – %2$d</string>
+
+    <string name="help_title">Ajuda</string>
+    <string name="help_body">• Uma densidade maior torna os elementos maiores; uma densidade menor permite exibir mais conteúdo.\n• Com uma menor largura ≥ 600 dp, a maioria dos apps usa o layout de tablet.\n• Abra este app uma vez após a instalação, caso contrário o Android não enviará a transmissão de inicialização.\n• Alguns dispositivos (como centrais multimídia automotivas com a ignição desligada) entram em suspensão em vez de desligar, portanto a inicialização não é acionada; mas a configuração de densidade geralmente é mantida.\n• Algumas ROMs (como MIUI) exigem autorizar o \"Início automático\" e ativar \"Depuração USB (Configurações de segurança)\" para a permissão ADB.\n• Apenas a tela principal é alterada.\n• Se um valor incorreto tornar a tela inutilizável, aguarde 15 s para a reversão automática ou execute adb shell wm density reset no computador.</string>
+</resources>

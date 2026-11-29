@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Плотность экрана</string>
+
+    <string name="status_title">Состояние устройства</string>
+    <string name="status_permission">Разрешение</string>
+    <string name="status_current">Текущая плотность</string>
+    <string name="status_default">Заводская плотность</string>
+    <string name="status_resolution">Разрешение</string>
+    <string name="status_sw">Наименьшая ширина</string>
+    <string name="backend_adb">✅ Разрешение ADB</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ Нет разрешения</string>
+
+    <string name="grant_explain">Для изменения плотности экрана требуется системное разрешение. Без root выполните эту команду один раз с компьютера через ADB:</string>
+    <string name="grant_steps">Инструкция: Настройки → Для разработчиков → включите «Отладка по USB» (или беспроводную отладку, затем adb connect &lt;IP устройства&gt;:5555) → выполните команду выше на компьютере → вернитесь и нажмите «Повторить поиск». Разрешение сохраняется после перезагрузки и сбрасывается только при удалении приложения.</string>
+    <string name="copy_command">Скопировать команду</string>
+    <string name="copied">Скопировано</string>
+    <string name="redetect">Повторить поиск</string>
+
+    <string name="adjust_title">Настройка плотности</string>
+    <string name="preview_sw">Наименьшая ширина после применения ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">Заводская %1$d</string>
+    <string name="apply">Применить</string>
+    <string name="reset_default">Сброс к заводской</string>
+
+    <string name="layout_phone">интерфейс телефона</string>
+    <string name="layout_small_tablet">интерфейс компактного планшета</string>
+    <string name="layout_tablet">интерфейс планшета</string>
+
+    <string name="boot_title">Применять при загрузке</string>
+    <string name="boot_switch">Автоматически применять подтвержденную плотность при загрузке</string>
+    <string name="boot_need_permission">Сначала предоставьте разрешение.</string>
+    <string name="boot_no_target">Плотность еще не подтверждена. Примените значение и нажмите «Оставить», чтобы сохранить его.</string>
+    <string name="boot_target">Применяется при загрузке: %1$d dpi</string>
+
+    <string name="confirm_title">Сохранить эту настройку?</string>
+    <string name="confirm_body">Применено %1$d dpi. Настройка будет автоматически отменена через %2$d с, если не нажать «Оставить».</string>
+    <string name="keep">Оставить</string>
+    <string name="revert">Отменить</string>
+
+    <string name="error_title">Ошибка применения</string>
+    <string name="input_title">Ввести плотность</string>
+    <string name="input_range">Диапазон %1$d – %2$d</string>
+
+    <string name="help_title">Справка</string>
+    <string name="help_body">• Чем выше плотность, тем крупнее элементы; чем ниже плотность, тем больше контента помещается на экране.\n• При наименьшей ширине ≥ 600 dp большинство приложений переключаются на планшетный интерфейс.\n• После установки откройте приложение хотя бы один раз, иначе Android не отправит сигнал завершения загрузки.\n• Некоторые устройства (например, автомагнитолы при выключенном зажигании) переходят в спящий режим вместо выключения, поэтому автозапуск не срабатывает; однако сама плотность обычно сохраняется.\n• В некоторых прошивках (например, MIUI) необходимо разрешить «Автозапуск» и включить «Отладка по USB (настройки безопасности)» для выдачи прав через ADB.\n• Изменяется только основной экран.\n• Если из-за неверного значения экран стал непригодным для использования, подождите 15 с до автоматического возврата или выполните на компьютере adb shell wm density reset.</string>
+</resources>

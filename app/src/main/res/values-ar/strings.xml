@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">كثافة الشاشة</string>
+
+    <string name="status_title">حالة الجهاز</string>
+    <string name="status_permission">الإذن</string>
+    <string name="status_current">الكثافة الحالية</string>
+    <string name="status_default">الكثافة الافتراضية</string>
+    <string name="status_resolution">الدقة</string>
+    <string name="status_sw">أصغر عرض</string>
+    <string name="backend_adb">✅ إذن ADB</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ بدون إذن</string>
+
+    <string name="grant_explain">يتطلب تغيير كثافة الشاشة إذنًا من النظام. بدون Root، قم بتشغيل هذا الأمر مرة واحدة من جهاز الكمبيوتر عبر ADB:</string>
+    <string name="grant_steps">الخطوات: الإعدادات ← خيارات المطور ← تفعيل تصحيح أخطاء USB (أو تصحيح الأخطاء اللاسلكي، ثم adb connect &lt;عنوان IP للجهاز&gt;:5555) ← تشغيل الأمر أعلاه على الكمبيوتر ← العودة والضغط على \"إعادة الفحص\". يظل الإذن فعالاً بعد إعادة التشغيل ولا يُفقد إلا عند إلغاء تثبيت التطبيق.</string>
+    <string name="copy_command">نسخ الأمر</string>
+    <string name="copied">تم النسخ</string>
+    <string name="redetect">إعادة الفحص</string>
+
+    <string name="adjust_title">ضبط الكثافة</string>
+    <string name="preview_sw">أصغر عرض بعد التطبيق ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">الافتراضي %1$d</string>
+    <string name="apply">تطبيق</string>
+    <string name="reset_default">استعادة الافتراضي</string>
+
+    <string name="layout_phone">تخطيط الهاتف</string>
+    <string name="layout_small_tablet">تخطيط جهاز لوحي صغير</string>
+    <string name="layout_tablet">تخطيط جهاز لوحي</string>
+
+    <string name="boot_title">تطبيق عند بدء التشغيل</string>
+    <string name="boot_switch">إعادة تطبيق الكثافة المؤكدة تلقائيًا عند بدء التشغيل</string>
+    <string name="boot_need_permission">يجب منح الإذن أولاً.</string>
+    <string name="boot_no_target">لم يتم تأكيد أي كثافة بعد. طبق قيمة واضغط على \"احتفاظ\" لحفظها.</string>
+    <string name="boot_target">التطبيق عند بدء التشغيل: %1$d dpi</string>
+
+    <string name="confirm_title">الاحتفاظ بهذا الإعداد؟</string>
+    <string name="confirm_body">تم تطبيق %1$d dpi. ستتم استعادة الإعداد السابق تلقائيًا خلال %2$d ثانية ما لم تضغط على \"احتفاظ\".</string>
+    <string name="keep">احتفاظ</string>
+    <string name="revert">استعادة</string>
+
+    <string name="error_title">فشل التطبيق</string>
+    <string name="input_title">إدخال الكثافة</string>
+    <string name="input_range">النطاق %1$d – %2$d</string>
+
+    <string name="help_title">تعليمات</string>
+    <string name="help_body">• زيادة الكثافة تجعل عناصر الشاشة أكبر؛ وتقليل الكثافة يعرض المزيد من المحتوى.\n• عندما يكون \"أصغر عرض\" ≥ 600 dp، تستخدم معظم التطبيقات تخطيط الأجهزة اللوحية.\n• افتح هذا التطبيق مرة واحدة بعد التثبيت، وإلا فلن يرسل Android إشعار بدء التشغيل.\n• تدخل بعض الأجهزة (مثل شاشات السيارات عند إيقاف تشغيل المحرك) في وضع السكون بدلاً من إيقاف التشغيل بالكامل، لذا لا يُشغل تطبيق بدء التشغيل؛ ولكن يتم عادةً الاحتفاظ بإعداد الكثافة.\n• تتطلب بعض الواجهات (مثل MIUI) السماح بـ \"التشغيل التلقائي\" وتفعيل \"تصحيح أخطاء USB (إعدادات الأمان)\" لمنح إذن ADB.\n• يتم تعديل الشاشة الرئيسية فقط.\n• إذا جعلت قيمة خاطئة الشاشة غير قابلة للاستخدام، فانتظر 15 ثانية للاستعادة التلقائية، أو نفّذ adb shell wm density reset على الكمبيوتر.</string>
+</resources>

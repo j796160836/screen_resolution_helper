@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">画面密度調整</string>
+
+    <string name="status_title">端末の状態</string>
+    <string name="status_permission">権限</string>
+    <string name="status_current">現在の密度</string>
+    <string name="status_default">初期密度</string>
+    <string name="status_resolution">解像度</string>
+    <string name="status_sw">最小幅</string>
+    <string name="backend_adb">✅ ADB 権限</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ 権限なし</string>
+
+    <string name="grant_explain">画面密度を変更するにはシステム権限が必要です。Root 化されていない場合は、PC から ADB 経由で以下のコマンドを 1 度実行してください：</string>
+    <string name="grant_steps">手順：設定 → 開発者向けオプション → USB デバッグを有効化（またはワイヤレスデバッグを有効化し、adb connect &lt;端末IP&gt;:5555 で接続）→ PC で上記のコマンドを実行 → アプリに戻り「再検出」をタップ。権限は再起動後も保持され、アプリをアンインストールした場合のみ無効になります。</string>
+    <string name="copy_command">コマンドをコピー</string>
+    <string name="copied">コピーしました</string>
+    <string name="redetect">再検出</string>
+
+    <string name="adjust_title">密度調整</string>
+    <string name="preview_sw">適用後の最小幅 約 %1$d dp（%2$s）</string>
+    <string name="preset_default">初期値 %1$d</string>
+    <string name="apply">適用</string>
+    <string name="reset_default">初期値に戻す</string>
+
+    <string name="layout_phone">スマートフォン配置</string>
+    <string name="layout_small_tablet">小型タブレット配置</string>
+    <string name="layout_tablet">タブレット配置</string>
+
+    <string name="boot_title">起動時に自動適用</string>
+    <string name="boot_switch">起動時に確認済みの密度を自動適用</string>
+    <string name="boot_need_permission">先に権限を取得してください。</string>
+    <string name="boot_no_target">確認済みの密度がありません。適用後に「保持」をタップすると保存されます。</string>
+    <string name="boot_target">起動時に適用：%1$d dpi</string>
+
+    <string name="confirm_title">この設定を保持しますか？</string>
+    <string name="confirm_body">%1$d dpi を適用しました。%2$d 秒以内に「保持」をタップしない場合、自動的に元に戻ります。</string>
+    <string name="keep">保持</string>
+    <string name="revert">戻す</string>
+
+    <string name="error_title">適用に失敗しました</string>
+    <string name="input_title">密度を入力</string>
+    <string name="input_range">範囲 %1$d ～ %2$d</string>
+
+    <string name="help_title">ヘルプ</string>
+    <string name="help_body">• 密度を大きくすると画面要素が拡大表示され、小さくするとより多くのコンテンツが表示されます。\n• 「最小幅」が 600 dp 以上のとき、多くのアプリでタブレット向け配置が適用されます。\n• インストール後はアプリを 1 度開いてください。開かないとシステムから起動通知が配信されません。\n• 一部の端末（エンジン停止時の車載器など）はシャットダウンではなくスリープに入るため、起動時適用はトリガーされませんが、密度設定自体は通常維持されます。\n• 一部の ROM（MIUI など）では「自動起動」の許可や、ADB 権限のための「USB デバッグ（セキュリティ設定）」を有効にする必要があります。\n• メインディスプレイのみ変更されます。\n• 誤った値で操作できなくなった場合、15 秒待つと自動で復元されます。または PC から adb shell wm density reset を実行してください。</string>
+</resources>

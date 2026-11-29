@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Densité d\'écran</string>
+
+    <string name="status_title">État de l\'appareil</string>
+    <string name="status_permission">Autorisation</string>
+    <string name="status_current">Densité actuelle</string>
+    <string name="status_default">Densité d\'origine</string>
+    <string name="status_resolution">Résolution</string>
+    <string name="status_sw">Plus petite largeur</string>
+    <string name="backend_adb">✅ Autorisation ADB</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ Aucune autorisation</string>
+
+    <string name="grant_explain">La modification de la densité d\'écran nécessite une autorisation système. Sans root, exécutez cette commande une fois depuis un ordinateur via ADB :</string>
+    <string name="grant_steps">Étapes : Paramètres → Options pour les développeurs → activer le Débogage USB (ou débogage sans fil, puis adb connect &lt;IP appareil&gt;:5555) → exécuter la commande ci-dessus sur l\'ordinateur → revenir et appuyer sur \"Redétecter\". L\'autorisation persiste après le redémarrage et n\'est perdue que si l\'application est désinstallée.</string>
+    <string name="copy_command">Copier la commande</string>
+    <string name="copied">Copié</string>
+    <string name="redetect">Redétecter</string>
+
+    <string name="adjust_title">Ajuster la densité</string>
+    <string name="preview_sw">Plus petite largeur après application ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">Origine %1$d</string>
+    <string name="apply">Appliquer</string>
+    <string name="reset_default">Réinitialiser par défaut</string>
+
+    <string name="layout_phone">disposition téléphone</string>
+    <string name="layout_small_tablet">disposition petite tablette</string>
+    <string name="layout_tablet">disposition tablette</string>
+
+    <string name="boot_title">Appliquer au démarrage</string>
+    <string name="boot_switch">Réappliquer la densité confirmée au démarrage</string>
+    <string name="boot_need_permission">Veuillez d\'abord accorder l\'autorisation.</string>
+    <string name="boot_no_target">Aucune densité confirmée pour l\'instant. Appliquez-en une et appuyez sur \"Conserver\" pour l\'enregistrer.</string>
+    <string name="boot_target">Appliqué au démarrage : %1$d dpi</string>
+
+    <string name="confirm_title">Conserver ce réglage ?</string>
+    <string name="confirm_body">%1$d dpi appliqués. Ce paramètre sera automatiquement rétabli dans %2$d s sauf si vous appuyez sur \"Conserver\".</string>
+    <string name="keep">Conserver</string>
+    <string name="revert">Rétablir</string>
+
+    <string name="error_title">Échec de l\'application</string>
+    <string name="input_title">Entrer la densité</string>
+    <string name="input_range">Plage %1$d – %2$d</string>
+
+    <string name="help_title">Aide</string>
+    <string name="help_body">• Une densité plus élevée agrandit les éléments ; une densité plus faible permet d\'afficher plus de contenu.\n• Avec une plus petite largeur ≥ 600 dp, la plupart des applications utilisent la disposition pour tablette.\n• Ouvrez cette application une fois après l\'installation, sinon Android n\'enverra pas la diffusion de démarrage.\n• Certains appareils (par ex. autoradios de voiture lorsque le contact est coupé) se mettent en veille au lieu de s\'éteindre, le démarrage ne sera donc pas déclenché ; mais la densité est généralement conservée.\n• Certaines ROM (comme MIUI) nécessitent d\'autoriser le \"Démarrage automatique\" et d\'activer \"Débogage USB (paramètres de sécurité)\" pour l\'autorisation ADB.\n• Seul l\'écran principal est modifié.\n• Si une valeur incorrecte rend l\'écran inutilisable, attendez 15 s pour la restauration automatique ou exécutez adb shell wm density reset sur un ordinateur.</string>
+</resources>

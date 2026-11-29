@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">화면 밀도 조절</string>
+
+    <string name="status_title">기기 상태</string>
+    <string name="status_permission">권한</string>
+    <string name="status_current">현재 밀도</string>
+    <string name="status_default">기본 밀도</string>
+    <string name="status_resolution">해상도</string>
+    <string name="status_sw">최소 너비</string>
+    <string name="backend_adb">✅ ADB 권한</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ 권한 없음</string>
+
+    <string name="grant_explain">화면 밀도를 변경하려면 시스템 권한이 필요합니다. Root 권한이 없는 경우 컴퓨터에서 ADB를 통해 다음 명령어를 한 번 실행하세요:</string>
+    <string name="grant_steps">단계: 설정 → 개발자 옵션 → USB 디버깅 활성화(또는 무선 디버깅 후 adb connect &lt;기기 IP&gt;:5555 연결) → 컴퓨터에서 위 명령어 실행 → 앱으로 돌아와 \"다시 감지\" 탭. 권한은 재부팅 후에도 유지되며 앱을 삭제해야만 사라집니다.</string>
+    <string name="copy_command">명령어 복사</string>
+    <string name="copied">복사됨</string>
+    <string name="redetect">다시 감지</string>
+
+    <string name="adjust_title">밀도 조절</string>
+    <string name="preview_sw">적용 후 최소 너비 약 %1$d dp (%2$s)</string>
+    <string name="preset_default">기본값 %1$d</string>
+    <string name="apply">적용</string>
+    <string name="reset_default">기본값으로 초기화</string>
+
+    <string name="layout_phone">스마트폰 레이아웃</string>
+    <string name="layout_small_tablet">소형 태블릿 레이아웃</string>
+    <string name="layout_tablet">태블릿 레이아웃</string>
+
+    <string name="boot_title">부팅 시 자동 적용</string>
+    <string name="boot_switch">부팅 시 확인된 밀도 자동 적용</string>
+    <string name="boot_need_permission">먼저 권한을 부여해야 합니다.</string>
+    <string name="boot_no_target">아직 확인된 밀도가 없습니다. 적용 후 \"유지\"를 눌러야 저장됩니다.</string>
+    <string name="boot_target">부팅 시 적용: %1$d dpi</string>
+
+    <string name="confirm_title">이 설정을 유지할까요?</string>
+    <string name="confirm_body">%1$d dpi가 적용되었습니다. %2$d초 안에 \"유지\"를 누르지 않으면 자동으로 원래대로 복원됩니다.</string>
+    <string name="keep">유지</string>
+    <string name="revert">되돌리기</string>
+
+    <string name="error_title">적용 실패</string>
+    <string name="input_title">밀도 입력</string>
+    <string name="input_range">범위 %1$d – %2$d</string>
+
+    <string name="help_title">도움말</string>
+    <string name="help_body">• 밀도가 높을수록 화면 구성 요소가 커지고, 낮을수록 더 많은 콘텐츠가 표시됩니다.\n• 최소 너비가 600 dp 이상이면 대부분의 앱이 태블릿 레이아웃을 사용합니다.\n• 앱을 설치한 후 한 번 열어야 안드로이드 시스템이 부팅 브로드캐스트를 전달합니다.\n• 일부 기기(예: 시동을 끈 차량용 내비게이션/헤드유닛)는 종료가 아닌 절전 모드로 들어가므로 부팅 적용이 작동하지 않을 수 있으나, 밀도 설정 자체는 일반적으로 유지됩니다.\n• 일부 ROM(예: MIUI)의 경우 \"자동 시작\" 허용 및 ADB 권한을 위한 \"USB 디버깅(보안 설정)\"을 켜야 합니다.\n• 메인 디스플레이에만 적용됩니다.\n• 잘못된 설정으로 화면 조작이 불가능한 경우 15초 동안 기다리면 자동 복원되거나 컴퓨터에서 adb shell wm density reset을 실행하세요.</string>
+</resources>

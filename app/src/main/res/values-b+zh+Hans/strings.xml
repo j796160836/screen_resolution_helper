@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">屏幕密度调整</string>
+
+    <string name="status_title">设备状态</string>
+    <string name="status_permission">权限</string>
+    <string name="status_current">当前密度</string>
+    <string name="status_default">出厂密度</string>
+    <string name="status_resolution">分辨率</string>
+    <string name="status_sw">最小宽度</string>
+    <string name="backend_adb">✅ ADB 授权</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ 无权限</string>
+
+    <string name="grant_explain">修改屏幕密度需要系统权限。若未获取 Root，请在电脑上通过 ADB 执行以下命令一次：</string>
+    <string name="grant_steps">步骤：设置 → 开发者选项 → 开启 USB 调试（或无线调试，再使用 adb connect &lt;设备IP&gt;:5555 连接）→ 在电脑上执行上述命令 → 返回应用点击“重新检测”。授权在重启后依然有效，仅卸载应用时会失效。</string>
+    <string name="copy_command">复制命令</string>
+    <string name="copied">已复制</string>
+    <string name="redetect">重新检测</string>
+
+    <string name="adjust_title">调整密度</string>
+    <string name="preview_sw">应用后最小宽度约 %1$d dp（%2$s）</string>
+    <string name="preset_default">出厂 %1$d</string>
+    <string name="apply">应用</string>
+    <string name="reset_default">恢复出厂</string>
+
+    <string name="layout_phone">手机布局</string>
+    <string name="layout_small_tablet">小平板布局</string>
+    <string name="layout_tablet">平板布局</string>
+
+    <string name="boot_title">开机自动应用</string>
+    <string name="boot_switch">开机时自动应用已确认的密度</string>
+    <string name="boot_need_permission">需要先获取权限。</string>
+    <string name="boot_no_target">尚未确认任何密度。应用并点击“保留”后才会保存。</string>
+    <string name="boot_target">开机时应用：%1$d dpi</string>
+
+    <string name="confirm_title">保留此设置？</string>
+    <string name="confirm_body">已应用 %1$d dpi。若 %2$d 秒内未点击“保留”，将自动恢复。</string>
+    <string name="keep">保留</string>
+    <string name="revert">恢复</string>
+
+    <string name="error_title">应用失败</string>
+    <string name="input_title">输入密度</string>
+    <string name="input_range">范围 %1$d – %2$d</string>
+
+    <string name="help_title">说明</string>
+    <string name="help_body">• 密度越大，界面元素越大；密度越小，可显示的内容越多。\n• “最小宽度”≥ 600 dp 时，多数应用会采用平板布局。\n• 安装后需先打开本应用一次，系统才会发送开机广播。\n• 部分设备（例如多数车机熄火）仅为休眠而非关机，不会触发开机应用；但密度设置本身通常会保留。\n• 部分 ROM（如 MIUI）需另外允许“自启动”，ADB 授权需开启“USB 调试（安全设置）”。\n• 仅调整主屏幕。\n• 若数值设置错误导致无法操作，等待 15 秒将自动恢复；或在电脑上执行 adb shell wm density reset。</string>
+</resources>

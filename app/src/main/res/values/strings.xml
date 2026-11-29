@@ -1,47 +1,47 @@
 <resources>
-    <string name="app_name">螢幕密度調整</string>
+    <string name="app_name">Screen Density</string>
 
-    <string name="status_title">裝置狀態</string>
-    <string name="status_permission">權限</string>
-    <string name="status_current">目前密度</string>
-    <string name="status_default">原廠密度</string>
-    <string name="status_resolution">解析度</string>
-    <string name="status_sw">最小寬度</string>
-    <string name="backend_adb">✅ ADB 授權</string>
+    <string name="status_title">Device status</string>
+    <string name="status_permission">Permission</string>
+    <string name="status_current">Current density</string>
+    <string name="status_default">Factory density</string>
+    <string name="status_resolution">Resolution</string>
+    <string name="status_sw">Smallest width</string>
+    <string name="backend_adb">✅ ADB grant</string>
     <string name="backend_root">✅ Root</string>
-    <string name="backend_none">❌ 無權限</string>
+    <string name="backend_none">❌ No permission</string>
 
-    <string name="grant_explain">修改螢幕密度需要系統權限。沒有 root 的話，請用電腦透過 ADB 執行下列指令一次：</string>
-    <string name="grant_steps">步驟：設定 → 開發者選項 → 開啟 USB 偵錯（或無線偵錯，再用 adb connect &lt;裝置IP&gt;:5555 連線）→ 在電腦執行上面的指令 → 回來按「重新偵測」。授權在重開機後仍有效，只有解除安裝 app 才會失效。</string>
-    <string name="copy_command">複製指令</string>
-    <string name="copied">已複製</string>
-    <string name="redetect">重新偵測</string>
+    <string name="grant_explain">Changing the screen density needs a system permission. Without root, run this command once from a computer via ADB:</string>
+    <string name="grant_steps">Steps: Settings → Developer options → enable USB debugging (or wireless debugging, then adb connect &lt;device IP&gt;:5555) → run the command above on your computer → come back and tap \"Re-detect\". The grant survives reboots and is only lost if the app is uninstalled.</string>
+    <string name="copy_command">Copy command</string>
+    <string name="copied">Copied</string>
+    <string name="redetect">Re-detect</string>
 
-    <string name="adjust_title">調整密度</string>
-    <string name="preview_sw">套用後最小寬度約 %1$d dp（%2$s）</string>
-    <string name="preset_default">原廠 %1$d</string>
-    <string name="apply">套用</string>
-    <string name="reset_default">還原原廠</string>
+    <string name="adjust_title">Adjust density</string>
+    <string name="preview_sw">Smallest width after applying ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">Factory %1$d</string>
+    <string name="apply">Apply</string>
+    <string name="reset_default">Reset to factory</string>
 
-    <string name="layout_phone">手機版面</string>
-    <string name="layout_small_tablet">小平板版面</string>
-    <string name="layout_tablet">平板版面</string>
+    <string name="layout_phone">phone layout</string>
+    <string name="layout_small_tablet">small tablet layout</string>
+    <string name="layout_tablet">tablet layout</string>
 
-    <string name="boot_title">開機自動套用</string>
-    <string name="boot_switch">開機時自動套用已確認的密度</string>
-    <string name="boot_need_permission">需要先取得權限。</string>
-    <string name="boot_no_target">尚未確認任何密度。套用並按「保留」後才會記住。</string>
-    <string name="boot_target">開機時套用：%1$d dpi</string>
+    <string name="boot_title">Apply on boot</string>
+    <string name="boot_switch">Re-apply the confirmed density at boot</string>
+    <string name="boot_need_permission">Grant permission first.</string>
+    <string name="boot_no_target">No density confirmed yet. Apply one and tap \"Keep\" to remember it.</string>
+    <string name="boot_target">Applied at boot: %1$d dpi</string>
 
-    <string name="confirm_title">保留此設定？</string>
-    <string name="confirm_body">已套用 %1$d dpi。若 %2$d 秒內沒有按「保留」，將自動還原。</string>
-    <string name="keep">保留</string>
-    <string name="revert">還原</string>
+    <string name="confirm_title">Keep this setting?</string>
+    <string name="confirm_body">%1$d dpi applied. It will be reverted automatically in %2$d s unless you tap \"Keep\".</string>
+    <string name="keep">Keep</string>
+    <string name="revert">Revert</string>
 
-    <string name="error_title">套用失敗</string>
-    <string name="input_title">輸入密度</string>
-    <string name="input_range">範圍 %1$d – %2$d</string>
+    <string name="error_title">Failed to apply</string>
+    <string name="input_title">Enter density</string>
+    <string name="input_range">Range %1$d – %2$d</string>
 
-    <string name="help_title">說明</string>
-    <string name="help_body">• 密度越大，畫面元素越大；密度越小，可顯示的內容越多。\n• 「最小寬度」≥ 600 dp 時，多數 app 會使用平板版面。\n• 安裝後需先開啟本 app 一次，系統才會傳送開機通知。\n• 部分裝置（例如多數車機熄火）是休眠而非關機，不會觸發開機套用；但密度設定本身通常會保留。\n• 部分 ROM（如 MIUI）需另外允許「自啟動」，ADB 授權需開啟「USB 偵錯（安全設定）」。\n• 只調整主螢幕。\n• 若畫面設錯無法操作，等待 15 秒會自動還原；或在電腦執行 adb shell wm density reset。</string>
+    <string name="help_title">Help</string>
+    <string name="help_body">• Higher density makes everything bigger; lower density fits more content.\n• With a smallest width ≥ 600 dp, most apps use their tablet layout.\n• Open this app once after installing, otherwise Android won\'t deliver the boot broadcast.\n• Some devices (e.g. most car head units when the ignition is off) sleep instead of shutting down, so boot apply won\'t run; the density itself is usually kept.\n• Some ROMs (e.g. MIUI) need \"Autostart\" allowed, and \"USB debugging (Security settings)\" for the ADB grant.\n• Only the main display is changed.\n• If a bad value makes the screen unusable, wait 15 s for the automatic revert, or run adb shell wm density reset.</string>
 </resources>

@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Pixeldichte</string>
+
+    <string name="status_title">Gerätestatus</string>
+    <string name="status_permission">Berechtigung</string>
+    <string name="status_current">Aktuelle Dichte</string>
+    <string name="status_default">Standarddichte</string>
+    <string name="status_resolution">Auflösung</string>
+    <string name="status_sw">Kleinste Breite</string>
+    <string name="backend_adb">✅ ADB-Berechtigung</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ Keine Berechtigung</string>
+
+    <string name="grant_explain">Das Ändern der Pixeldichte erfordert eine Systemberechtigung. Führen Sie ohne Root diesen Befehl einmalig vom Computer über ADB aus:</string>
+    <string name="grant_steps">Schritte: Einstellungen → Entwickleroptionen → USB-Debugging aktivieren (oder Drahtlos-Debugging, dann adb connect &lt;Geräte-IP&gt;:5555) → den obigen Befehl auf dem Computer ausführen → zurückkehren und auf \"Erneut prüfen\" tippen. Die Berechtigung bleibt nach Neustarts erhalten und geht nur beim Deinstallieren der App verloren.</string>
+    <string name="copy_command">Befehl kopieren</string>
+    <string name="copied">Kopiert</string>
+    <string name="redetect">Erneut prüfen</string>
+
+    <string name="adjust_title">Dichte anpassen</string>
+    <string name="preview_sw">Kleinste Breite nach Anwendung ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">Standard %1$d</string>
+    <string name="apply">Anwenden</string>
+    <string name="reset_default">Auf Standard zurücksetzen</string>
+
+    <string name="layout_phone">Smartphone-Layout</string>
+    <string name="layout_small_tablet">Kleines Tablet-Layout</string>
+    <string name="layout_tablet">Tablet-Layout</string>
+
+    <string name="boot_title">Beim Start anwenden</string>
+    <string name="boot_switch">Bestätigte Dichte beim Start automatisch anwenden</string>
+    <string name="boot_need_permission">Zuerst Berechtigung erteilen.</string>
+    <string name="boot_no_target">Noch keine Dichte bestätigt. Wenden Sie eine an und tippen Sie auf \"Behalten\", um sie zu speichern.</string>
+    <string name="boot_target">Beim Start angewendet: %1$d dpi</string>
+
+    <string name="confirm_title">Diese Einstellung behalten?</string>
+    <string name="confirm_body">%1$d dpi angewendet. Wird in %2$d s automatisch zurückgesetzt, es sei denn, Sie tippen auf \"Behalten\".</string>
+    <string name="keep">Behalten</string>
+    <string name="revert">Zurücksetzen</string>
+
+    <string name="error_title">Anwenden fehlgeschlagen</string>
+    <string name="input_title">Dichte eingeben</string>
+    <string name="input_range">Bereich %1$d – %2$d</string>
+
+    <string name="help_title">Hilfe</string>
+    <string name="help_body">• Eine höhere Dichte vergrößert Elemente; eine niedrigere Dichte stellt mehr Inhalt dar.\n• Bei einer kleinsten Breite von ≥ 600 dp nutzen die meisten Apps ihr Tablet-Layout.\n• Öffnen Sie diese App nach der Installation einmal, andernfalls sendet Android das Boot-Signal nicht.\n• Einige Geräte (z. B. viele Autoradios bei ausgeschalteter Zündung) gehen in den Ruhezustand statt herunterzufahren; daher wird der Start-Trigger nicht ausgelöst, die Dichte bleibt jedoch meist erhalten.\n• Manche ROMs (z. B. MIUI) erfordern die Freigabe von \"Autostart\" sowie \"USB-Debugging (Sicherheitseinstellungen)\" für die ADB-Berechtigung.\n• Nur das Hauptdisplay wird geändert.\n• Falls ein falscher Wert die Bedienung verhindert, warten Sie 15 s auf das automatische Zurücksetzen oder führen Sie am PC adb shell wm density reset aus.</string>
+</resources>
