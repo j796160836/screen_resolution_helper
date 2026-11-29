@@ -92,6 +92,10 @@ The root backend and Android 7–12 have not been tested yet.
 ./gradlew testDebugUnitTest    # unit tests
 ```
 
+### License
+
+[MIT](LICENSE)
+
 ---
 
 ## 繁體中文
@@ -181,3 +185,7 @@ Root 方式與 Android 7–12 尚未測試。
 ./gradlew assembleDebug        # APK 位於 app/build/outputs/apk/debug/app-debug.apk
 ./gradlew testDebugUnitTest    # 單元測試
 ```
+
+### 授權
+
+[MIT](LICENSE)
