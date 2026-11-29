@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Screen Density</string>
+
+    <string name="status_title">Device status</string>
+    <string name="status_permission">Permission</string>
+    <string name="status_current">Current density</string>
+    <string name="status_default">Factory density</string>
+    <string name="status_resolution">Resolution</string>
+    <string name="status_sw">Smallest width</string>
+    <string name="backend_adb">✅ ADB grant</string>
+    <string name="backend_root">✅ Root</string>
+    <string name="backend_none">❌ No permission</string>
+
+    <string name="grant_explain">Changing the screen density needs a system permission. Without root, run this command once from a computer via ADB:</string>
+    <string name="grant_steps">Steps: Settings → Developer options → enable USB debugging (or wireless debugging, then adb connect &lt;device IP&gt;:5555) → run the command above on your computer → come back and tap \"Re-detect\". The grant survives reboots and is only lost if the app is uninstalled.</string>
+    <string name="copy_command">Copy command</string>
+    <string name="copied">Copied</string>
+    <string name="redetect">Re-detect</string>
+
+    <string name="adjust_title">Adjust density</string>
+    <string name="preview_sw">Smallest width after applying ≈ %1$d dp (%2$s)</string>
+    <string name="preset_default">Factory %1$d</string>
+    <string name="apply">Apply</string>
+    <string name="reset_default">Reset to factory</string>
+
+    <string name="layout_phone">phone layout</string>
+    <string name="layout_small_tablet">small tablet layout</string>
+    <string name="layout_tablet">tablet layout</string>
+
+    <string name="boot_title">Apply on boot</string>
+    <string name="boot_switch">Re-apply the confirmed density at boot</string>
+    <string name="boot_need_permission">Grant permission first.</string>
+    <string name="boot_no_target">No density confirmed yet. Apply one and tap \"Keep\" to remember it.</string>
+    <string name="boot_target">Applied at boot: %1$d dpi</string>
+
+    <string name="confirm_title">Keep this setting?</string>
+    <string name="confirm_body">%1$d dpi applied. It will be reverted automatically in %2$d s unless you tap \"Keep\".</string>
+    <string name="keep">Keep</string>
+    <string name="revert">Revert</string>
+
+    <string name="error_title">Failed to apply</string>
+    <string name="input_title">Enter density</string>
+    <string name="input_range">Range %1$d – %2$d</string>
+
+    <string name="help_title">Help</string>
+    <string name="help_body">• Higher density makes everything bigger; lower density fits more content.\n• With a smallest width ≥ 600 dp, most apps use their tablet layout.\n• Open this app once after installing, otherwise Android won\'t deliver the boot broadcast.\n• Some devices (e.g. most car head units when the ignition is off) sleep instead of shutting down, so boot apply won\'t run; the density itself is usually kept.\n• Some ROMs (e.g. MIUI) need \"Autostart\" allowed, and \"USB debugging (Security settings)\" for the ADB grant.\n• Only the main display is changed.\n• If a bad value makes the screen unusable, wait 15 s for the automatic revert, or run adb shell wm density reset.</string>
+</resources>
