@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Density Helper" width="112" height="112" />
+  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Resolution Helper" width="112" height="112" />
 </p>
 
-<h1 align="center">Screen Density Helper</h1>
+<h1 align="center">Screen Resolution Helper</h1>
 
 <p align="center">
-  يتيح لك تطبيق Screen Density Helper ضبط كثافة الشاشة (DPI) على أندرويد لتغيير حجم عناصر الواجهة وكمية المحتوى المعروض. يدعم وحدات الوسائط في السيارات والهواتف والأجهزة اللوحية وأجهزة التلفاز التي تعمل بنظام Android 7.0 أو أحدث. بعد منح الإذن عبر ADB مرة واحدة، يمكنك ضبط الكثافة على الجهاز مباشرةً.
+  يتيح لك تطبيق Screen Resolution Helper ضبط كثافة الشاشة (DPI) على أندرويد لتغيير حجم عناصر الواجهة وكمية المحتوى المعروض. يدعم وحدات الوسائط في السيارات والهواتف والأجهزة اللوحية وأجهزة التلفاز التي تعمل بنظام Android 7.0 أو أحدث. بعد منح الإذن عبر ADB مرة واحدة، يمكنك ضبط الكثافة على الجهاز مباشرةً.
 </p>
 
 <p align="center">

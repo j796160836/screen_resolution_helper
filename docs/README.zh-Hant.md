@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Density Helper" width="112" height="112" />
+  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Resolution Helper" width="112" height="112" />
 </p>
 
-<h1 align="center">Screen Density Helper</h1>
+<h1 align="center">Screen Resolution Helper</h1>
 
 <p align="center">
   螢幕密度調整是一款 Android 工具，可調整螢幕密度（DPI），改變介面元素的大小與畫面能顯示的內容量。支援 Android 7.0 以上的車機、手機、平板和電視盒。完成一次性 ADB 授權後，就能直接在裝置上調整。

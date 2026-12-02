@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Density Helper" width="112" height="112" />
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Resolution Helper" width="112" height="112" />
 </p>
 
-<h1 align="center">Screen Density Helper</h1>
+<h1 align="center">Screen Resolution Helper</h1>
 
 <p align="center">
-  Screen Density Helper is an Android utility for adjusting screen density (DPI) to change the size of interface elements and how much content fits on screen. It supports car head units, phones, tablets, and TV boxes running Android 7.0 or later. After a one-time ADB permission grant, you can make adjustments directly on the device.
+  Screen Resolution Helper is an Android utility for adjusting screen density (DPI) to change the size of interface elements and how much content fits on screen. It supports car head units, phones, tablets, and TV boxes running Android 7.0 or later. After a one-time ADB permission grant, you can make adjustments directly on the device.
 </p>
 
 <p align="center">

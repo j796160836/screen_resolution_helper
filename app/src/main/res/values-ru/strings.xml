@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Плотность экрана</string>
+    <string name="app_name">Разрешение экрана</string>
 
     <string name="status_title">Состояние устройства</string>
     <string name="status_permission">Разрешение</string>

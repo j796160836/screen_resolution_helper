@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">화면 밀도 조절</string>
+    <string name="app_name">화면 해상도 조절</string>
 
     <string name="status_title">기기 상태</string>
     <string name="status_permission">권한</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">كثافة الشاشة</string>
+    <string name="app_name">دقة الشاشة</string>
 
     <string name="status_title">حالة الجهاز</string>
     <string name="status_permission">الإذن</string>

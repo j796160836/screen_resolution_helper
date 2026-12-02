@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Densité d\'écran</string>
+    <string name="app_name">Résolution d\'écran</string>
 
     <string name="status_title">État de l\'appareil</string>
     <string name="status_permission">Autorisation</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">屏幕密度调整</string>
+    <string name="app_name">屏幕分辨率调整</string>
 
     <string name="status_title">设备状态</string>
     <string name="status_permission">权限</string>

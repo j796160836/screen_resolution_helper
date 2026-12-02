@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Pixeldichte</string>
+    <string name="app_name">Bildschirmauflösung</string>
 
     <string name="status_title">Gerätestatus</string>
     <string name="status_permission">Berechtigung</string>

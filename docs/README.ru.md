@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Density Helper" width="112" height="112" />
+  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Resolution Helper" width="112" height="112" />
 </p>
 
-<h1 align="center">Screen Density Helper</h1>
+<h1 align="center">Screen Resolution Helper</h1>
 
 <p align="center">
-  Screen Density Helper — инструмент для настройки плотности экрана (DPI) в Android. Он позволяет менять размер элементов интерфейса и количество информации, помещающейся на экране. Поддерживаются автомагнитолы, телефоны, планшеты и ТВ-приставки с Android 7.0 и новее. Достаточно один раз выдать разрешение через ADB, после чего плотность можно менять прямо на устройстве.
+  Screen Resolution Helper — инструмент для настройки плотности экрана (DPI) в Android. Он позволяет менять размер элементов интерфейса и количество информации, помещающейся на экране. Поддерживаются автомагнитолы, телефоны, планшеты и ТВ-приставки с Android 7.0 и новее. Достаточно один раз выдать разрешение через ADB, после чего плотность можно менять прямо на устройстве.
 </p>
 
 <p align="center">

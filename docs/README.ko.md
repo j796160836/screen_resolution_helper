@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Density Helper" width="112" height="112" />
+  <img src="../app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Screen Resolution Helper" width="112" height="112" />
 </p>
 
-<h1 align="center">Screen Density Helper</h1>
+<h1 align="center">Screen Resolution Helper</h1>
 
 <p align="center">
-  Screen Density Helper는 Android 화면 밀도(DPI)를 조절해 인터페이스 요소의 크기와 화면에 표시되는 콘텐츠의 양을 바꾸는 도구입니다. Android 7.0 이상의 차량용 헤드 유닛, 휴대전화, 태블릿, TV 박스를 지원합니다. ADB로 권한을 한 번 부여하면 기기에서 직접 조절할 수 있습니다.
+  Screen Resolution Helper는 Android 화면 밀도(DPI)를 조절해 인터페이스 요소의 크기와 화면에 표시되는 콘텐츠의 양을 바꾸는 도구입니다. Android 7.0 이상의 차량용 헤드 유닛, 휴대전화, 태블릿, TV 박스를 지원합니다. ADB로 권한을 한 번 부여하면 기기에서 직접 조절할 수 있습니다.
 </p>
 
 <p align="center">
