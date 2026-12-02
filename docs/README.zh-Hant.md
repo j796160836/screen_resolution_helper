@@ -52,9 +52,13 @@
   - 有 [ADB](https://developer.android.com/tools/adb) 的電腦，只需授權一次（免 root）
   - 已 root 的裝置（可使用 `su`）
 
+## 下載
+
+從 [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 下載最新的已簽署 APK `screen-density-helper.apk`，或使用[直接下載連結](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)。在裝置上開啟檔案即可安裝，若出現提示，請允許安裝不明來源的應用程式。也可以在電腦上執行 `adb install screen-density-helper.apk` 安裝。
+
 ## 安裝
 
-1. 從 GitHub Releases 下載並安裝 APK，也可自行建置後執行 `adb install app-debug.apk`。
+1. 依[下載](#下載)一節安裝 APK，也可自行建置後執行 `adb install app-debug.apk`。
 2. **授權**（已 root 可跳過）：
    1. 在裝置上開啟「設定 → 開發者選項」，啟用「USB 偵錯」，用 USB 連接電腦後在裝置上允許偵錯。若裝置支援[無線偵錯](https://developer.android.com/tools/adb#connect-to-a-device-over-wi-fi)，請讓兩台裝置連上同一個 Wi-Fi，開啟配對視窗後執行 `adb pair <IP>:<配對通訊埠>`。如未自動連線，再用無線偵錯主畫面上的位址和通訊埠執行 `adb connect <IP>:<偵錯通訊埠>`。
    2. 在電腦執行：

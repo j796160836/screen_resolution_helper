@@ -40,6 +40,10 @@
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## 下载
+
+从 [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 下载最新的已签名 APK `screen-density-helper.apk`，或使用[直接下载链接](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)。在设备上打开文件即可安装，如有提示，请允许安装未知来源应用。也可以在电脑上执行 `adb install screen-density-helper.apk` 安装。
+
 ## 安装与授权
 
 从 GitHub Releases 下载并安装 APK。已 root 的设备可使用 `su`；其他设备只需通过 ADB 授权一次。在「设置 → 开发者选项」开启 USB 调试，连接电脑并允许调试。Android 11 及以上也可开启无线调试，按配对对话框使用 `adb pair`，再用无线调试主页面显示的地址和端口执行 `adb connect`。

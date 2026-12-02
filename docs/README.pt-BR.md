@@ -40,6 +40,10 @@ O controle deslizante ajusta de 10 em 10 DPI, e os botões ±, de 1 em 1 DPI. To
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## Download
+
+Baixe o APK assinado mais recente, `screen-density-helper.apk`, pelo [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) ou por este [link direto](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Abra o arquivo no aparelho para instalar e, se solicitado, permita a instalação de fontes desconhecidas. Você também pode instalar pelo computador com `adb install screen-density-helper.apk`.
+
 ## Instalação e permissão
 
 Instale o APK pelo GitHub Releases. Em aparelhos com root, você pode usar `su`. Nos demais, conceda a permissão uma vez com ADB. Ative a depuração USB em Configurações → Opções do desenvolvedor, conecte o aparelho ao computador e autorize a conexão. Para usar a depuração sem fio no Android 11 ou posterior, execute `adb pair` com a caixa de pareamento aberta e depois `adb connect` com o endereço e a porta da tela principal de depuração sem fio.

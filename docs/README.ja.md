@@ -40,6 +40,10 @@
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## ダウンロード
+
+最新の署名済み APK `screen-density-helper.apk` を [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) または[直接ダウンロードリンク](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)から入手します。端末でファイルを開いてインストールします。確認が表示されたら提供元不明のアプリのインストールを許可してください。PC から `adb install screen-density-helper.apk` でインストールすることもできます。
+
 ## インストールと権限
 
 GitHub Releases から APK をインストールします。root 化済みの端末では `su` を使用できます。それ以外は ADB で一度権限を付与します。「設定 → 開発者向けオプション」で USB デバッグを有効にし、PC に接続して許可します。Android 11 以降のワイヤレスデバッグでは、ペア設定画面で `adb pair` を行い、メイン画面に表示されるアドレスとポートに `adb connect` します。

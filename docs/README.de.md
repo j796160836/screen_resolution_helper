@@ -40,6 +40,10 @@ Der Regler arbeitet in 10-DPI-Schritten, die ±-Tasten in 1-DPI-Schritten. Durch
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## Download
+
+Lade die neueste signierte APK `screen-density-helper.apk` aus [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) oder über diesen [Direktlink](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk) herunter. Öffne die Datei auf dem Gerät, um sie zu installieren, und erlaube bei Nachfrage die Installation aus unbekannten Quellen. Alternativ installierst du sie vom Computer mit `adb install screen-density-helper.apk`.
+
 ## Installation und Berechtigung
 
 Installiere die APK aus GitHub Releases. Auf gerooteten Geräten kannst du `su` verwenden. Andernfalls erteilst du die Berechtigung einmal über ADB. Aktiviere in Einstellungen → Entwickleroptionen das USB-Debugging, verbinde das Gerät mit dem Computer und bestätige die Verbindung. Für kabelloses Debugging ab Android 11 verwende `adb pair` mit dem Kopplungsdialog und anschließend `adb connect` mit Adresse und Port aus dem Hauptbildschirm für kabelloses Debugging.

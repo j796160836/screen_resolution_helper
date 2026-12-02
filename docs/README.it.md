@@ -40,6 +40,10 @@ Il cursore varia la densità di 10 DPI e i pulsanti ± di 1 DPI. Toccando il val
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## Download
+
+Scarica l’ultimo APK firmato, `screen-density-helper.apk`, da [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) o con questo [link diretto](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Apri il file sul dispositivo per installarlo e, se richiesto, consenti l’installazione da origini sconosciute. In alternativa installalo da un computer con `adb install screen-density-helper.apk`.
+
 ## Installazione e autorizzazione
 
 Installa l’APK da GitHub Releases. Su un dispositivo con root puoi usare `su`. Negli altri casi concedi l’autorizzazione una volta tramite ADB. Attiva il debug USB in Impostazioni → Opzioni sviluppatore, collega il dispositivo al computer e autorizza la connessione. Per il debug wireless da Android 11, usa `adb pair` con la finestra di associazione, poi `adb connect` con l’indirizzo e la porta mostrati nella schermata principale del debug wireless.

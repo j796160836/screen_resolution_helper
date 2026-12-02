@@ -40,6 +40,10 @@ Le curseur règle la densité par pas de 10 DPI, les boutons ± par pas de 1 DPI
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## Téléchargement
+
+Téléchargez le dernier APK signé, `screen-density-helper.apk`, depuis [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) ou via ce [lien direct](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Ouvrez le fichier sur l’appareil pour l’installer et, si demandé, autorisez l’installation d’applications de sources inconnues. Vous pouvez aussi l’installer depuis un ordinateur avec `adb install screen-density-helper.apk`.
+
 ## Installation et autorisations
 
 Installez l’APK depuis GitHub Releases. Un appareil rooté peut utiliser `su`. Sinon, accordez l’autorisation une fois via ADB. Activez le débogage USB dans Paramètres → Options pour les développeurs, connectez l’appareil à l’ordinateur et autorisez la connexion. Sous Android 11 ou version ultérieure, le débogage sans fil permet d’utiliser `adb pair` avec la boîte de dialogue d’association, puis `adb connect` avec l’adresse et le port affichés sur l’écran principal du débogage sans fil.

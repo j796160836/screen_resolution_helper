@@ -52,9 +52,13 @@
   - A computer with [ADB](https://developer.android.com/tools/adb), used once to grant a permission (no root needed)
   - A rooted device (`su` available)
 
+## Download
+
+Download the latest signed APK, `screen-density-helper.apk`, from [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) or with this [direct link](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Open the file on the device to install it, allowing installs from unknown sources if prompted. Or install it from a computer with `adb install screen-density-helper.apk`.
+
 ## Installation
 
-1. Install the APK from GitHub Releases or from a local build (for example, `adb install app-debug.apk`).
+1. Install the APK from [Download](#download), or a local build (for example, `adb install app-debug.apk`).
 2. **Grant the permission** (skip this if your device is rooted):
    1. On the device, open **Settings → Developer options**, enable **USB debugging**, then connect over USB and approve debugging on the device. For [wireless debugging](https://developer.android.com/tools/adb#connect-to-a-device-over-wi-fi) on supported devices, join the same Wi-Fi network, run `adb pair <IP>:<pairing-port>` with the pairing dialog open, then use `adb connect <IP>:<debugging-port>` if needed. The debugging port is shown on the main Wireless debugging screen.
    2. On your computer, run:

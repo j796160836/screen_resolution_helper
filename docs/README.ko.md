@@ -40,6 +40,10 @@
 
 `120 / 160 / 213 / 240 / 280 / 320 / 360 / 400 / 420 / 480 / 560 / 640`
 
+## 다운로드
+
+[GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 또는 [직접 다운로드 링크](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)에서 서명된 최신 APK `screen-density-helper.apk`를 받습니다. 기기에서 파일을 열어 설치하고, 안내가 표시되면 출처를 알 수 없는 앱 설치를 허용합니다. 컴퓨터에서 `adb install screen-density-helper.apk`로 설치할 수도 있습니다.
+
 ## 설치 및 권한
 
 GitHub Releases에서 APK를 받아 설치합니다. 루팅된 기기는 `su`를 사용할 수 있습니다. 그 외에는 ADB로 권한을 한 번 부여합니다. 설정 → 개발자 옵션에서 USB 디버깅을 켜고 컴퓨터에 연결한 뒤 디버깅을 허용합니다. Android 11 이상에서 무선 디버깅을 쓰려면 페어링 화면에서 `adb pair`를 사용한 뒤 기본 화면에 표시된 주소와 포트로 `adb connect`를 실행합니다.
