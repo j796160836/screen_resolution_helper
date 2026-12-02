@@ -1,0 +1,67 @@
+name: Build Android release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  release-apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out release commit
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up JDK
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: gradle
+
+      - name: Install Android SDK packages
+        run: sdkmanager 'platforms;android-37.0' 'build-tools;36.1.0'
+
+      - name: Build release APK
+        run: ./gradlew --no-daemon :app:assembleRelease
+
+      - name: Sign and verify APK
+        shell: bash
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          : "${KEYSTORE_BASE64:?Set ANDROID_KEYSTORE_BASE64}"
+          : "${KEYSTORE_PASSWORD:?Set ANDROID_KEYSTORE_PASSWORD}"
+          : "${KEY_ALIAS:?Set ANDROID_KEY_ALIAS}"
+          : "${KEY_PASSWORD:?Set ANDROID_KEY_PASSWORD}"
+
+          umask 077
+          keystore="$(mktemp "$RUNNER_TEMP/android-release.XXXXXX")"
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$keystore"
+
+          build_tools="$ANDROID_HOME/build-tools/36.1.0"
+          "$build_tools/zipalign" -P 16 -f 4 \
+            app/build/outputs/apk/release/app-release-unsigned.apk \
+            "$RUNNER_TEMP/app-release-aligned.apk"
+          "$build_tools/apksigner" sign \
+            --ks "$keystore" --ks-pass env:KEYSTORE_PASSWORD \
+            --ks-key-alias "$KEY_ALIAS" --key-pass env:KEY_PASSWORD \
+            --out "$RUNNER_TEMP/screen-density-helper.apk" \
+            "$RUNNER_TEMP/app-release-aligned.apk"
+          "$build_tools/apksigner" verify "$RUNNER_TEMP/screen-density-helper.apk"
+
+      - name: Attach APK to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release upload --repo "$GITHUB_REPOSITORY" \
+            -- "$RELEASE_TAG" "$RUNNER_TEMP/screen-density-helper.apk"
