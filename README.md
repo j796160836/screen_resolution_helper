@@ -126,16 +126,7 @@ The root backend and Android 7–12 have not been tested yet.
 
 ## Publishing a release
 
-Set these repository secrets under **Settings → Secrets and variables → Actions**.
-
-| Secret | Value |
-| --- | --- |
-| `ANDROID_KEYSTORE_BASE64` | Base64-encoded release keystore file |
-| `ANDROID_KEYSTORE_PASSWORD` | Keystore password |
-| `ANDROID_KEY_ALIAS` | Release key alias |
-| `ANDROID_KEY_PASSWORD` | Release key password |
-
-Update `versionCode` and `versionName` in `app/build.gradle.kts`, then publish a GitHub Release whose tag points to a commit containing the workflow and version changes. The workflow builds and signs the tagged commit and attaches `screen-density-helper.apk` to that release. Use the same release signing key for updates.
+See [docs/RELEASING.md](docs/RELEASING.md) for the required secrets and release steps.
 
 ## License
 
