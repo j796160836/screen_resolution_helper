@@ -25,7 +25,10 @@ jobs:
           cache: gradle
 
       - name: Install Android SDK packages
-        run: sdkmanager 'platforms;android-37.0' 'build-tools;36.1.0'
+        run: |
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$sdkmanager" --licenses > /dev/null || true
+          "$sdkmanager" 'platforms;android-37.0' 'build-tools;36.1.0'
 
       - name: Build release APK
         run: ./gradlew --no-daemon :app:assembleRelease
