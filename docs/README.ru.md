@@ -42,7 +42,7 @@
 
 ## Загрузка
 
-Скачайте последний подписанный APK `screen-density-helper.apk` из [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) или по [прямой ссылке](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Откройте файл на устройстве, чтобы установить его, и при запросе разрешите установку из неизвестных источников. Также можно установить его с компьютера командой `adb install screen-density-helper.apk`.
+Скачайте последний подписанный APK `screen-density-helper-<version>.apk` из [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest). Откройте файл на устройстве, чтобы установить его, и при запросе разрешите установку из неизвестных источников. Также можно установить его с компьютера командой `adb install screen-density-helper-<version>.apk`. К каждому выпуску также приложен файл `.sha256` для проверки загрузки.
 
 ## Установка и разрешение
 
@@ -86,7 +86,7 @@ adb shell wm density reset
 
 ## Сборка и публикация
 
-Отладочный APK находится в `app/build/outputs/apk/debug/app-debug.apk`. Обновите `versionCode` и `versionName` и настройте секреты подписи по английской инструкции. После публикации выпуска в GitHub рабочий процесс прикрепит подписанный `screen-density-helper.apk`. Для обновлений используйте тот же ключ подписи.
+Отладочный APK находится в `app/build/outputs/apk/debug/app-debug.apk`. Обновите `versionCode` и `versionName` и настройте секреты подписи по английской инструкции. После публикации выпуска в GitHub рабочий процесс прикрепит подписанный `screen-density-helper-<version>.apk`. Для обновлений используйте тот же ключ подписи.
 
 ```sh
 ./gradlew assembleDebug

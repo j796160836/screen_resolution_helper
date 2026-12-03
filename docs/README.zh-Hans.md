@@ -42,7 +42,7 @@
 
 ## 下载
 
-从 [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 下载最新的已签名 APK `screen-density-helper.apk`，或使用[直接下载链接](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)。在设备上打开文件即可安装，如有提示，请允许安装未知来源应用。也可以在电脑上执行 `adb install screen-density-helper.apk` 安装。
+从 [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 下载最新的已签名 APK `screen-density-helper-<version>.apk`。在设备上打开文件即可安装，如有提示，请允许安装未知来源应用。也可以在电脑上执行 `adb install screen-density-helper-<version>.apk` 安装。每个 Release 还附有 `.sha256` 文件，可用于校验下载。
 
 ## 安装与授权
 
@@ -86,7 +86,7 @@ ADB 授予 `WRITE_SECURE_SETTINGS` 后，应用通过反射调用隐藏的 `IWin
 
 ## 构建与发布
 
-调试 APK 位于 `app/build/outputs/apk/debug/app-debug.apk`。发布前更新 `versionCode` 和 `versionName`，并按英文说明配置签名密钥。发布 GitHub Release 后，工作流会构建并附上已签名的 `screen-density-helper.apk`。后续更新需使用同一签名密钥。
+调试 APK 位于 `app/build/outputs/apk/debug/app-debug.apk`。发布前更新 `versionCode` 和 `versionName`，并按英文说明配置签名密钥。发布 GitHub Release 后，工作流会构建并附上已签名的 `screen-density-helper-<version>.apk`。后续更新需使用同一签名密钥。
 
 ```sh
 ./gradlew assembleDebug

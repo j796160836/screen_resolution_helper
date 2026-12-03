@@ -42,7 +42,7 @@ Il cursore varia la densità di 10 DPI e i pulsanti ± di 1 DPI. Toccando il val
 
 ## Download
 
-Scarica l’ultimo APK firmato, `screen-density-helper.apk`, da [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) o con questo [link diretto](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Apri il file sul dispositivo per installarlo e, se richiesto, consenti l’installazione da origini sconosciute. In alternativa installalo da un computer con `adb install screen-density-helper.apk`.
+Scarica l’ultimo APK firmato, `screen-density-helper-<version>.apk`, da [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest). Apri il file sul dispositivo per installarlo e, se richiesto, consenti l’installazione da origini sconosciute. In alternativa installalo da un computer con `adb install screen-density-helper-<version>.apk`. Ogni release include anche un file `.sha256` per verificare il download.
 
 ## Installazione e autorizzazione
 
@@ -86,7 +86,7 @@ Dopo aver ottenuto `WRITE_SECURE_SETTINGS` via ADB, l’app richiama tramite ref
 
 ## Compilazione e pubblicazione
 
-L’APK di debug si trova in `app/build/outputs/apk/debug/app-debug.apk`. Aggiorna `versionCode` e `versionName` e configura i segreti per la firma seguendo la guida in inglese. Quando pubblichi una release `su` GitHub, il workflow allega `screen-density-helper.apk` firmato. Usa la stessa chiave di firma per gli aggiornamenti.
+L’APK di debug si trova in `app/build/outputs/apk/debug/app-debug.apk`. Aggiorna `versionCode` e `versionName` e configura i segreti per la firma seguendo la guida in inglese. Quando pubblichi una release `su` GitHub, il workflow allega `screen-density-helper-<version>.apk` firmato. Usa la stessa chiave di firma per gli aggiornamenti.
 
 ```sh
 ./gradlew assembleDebug

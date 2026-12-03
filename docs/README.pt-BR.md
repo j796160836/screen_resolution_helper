@@ -42,7 +42,7 @@ O controle deslizante ajusta de 10 em 10 DPI, e os botões ±, de 1 em 1 DPI. To
 
 ## Download
 
-Baixe o APK assinado mais recente, `screen-density-helper.apk`, pelo [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) ou por este [link direto](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Abra o arquivo no aparelho para instalar e, se solicitado, permita a instalação de fontes desconhecidas. Você também pode instalar pelo computador com `adb install screen-density-helper.apk`.
+Baixe o APK assinado mais recente, `screen-density-helper-<version>.apk`, pelo [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest). Abra o arquivo no aparelho para instalar e, se solicitado, permita a instalação de fontes desconhecidas. Você também pode instalar pelo computador com `adb install screen-density-helper-<version>.apk`. Cada versão também tem um arquivo `.sha256` para verificar o download.
 
 ## Instalação e permissão
 
@@ -86,7 +86,7 @@ Com `WRITE_SECURE_SETTINGS` concedida via ADB, o app chama a API oculta `IWindow
 
 ## Compilação e publicação
 
-O APK de depuração fica em `app/build/outputs/apk/debug/app-debug.apk`. Atualize `versionCode` e `versionName` e configure os segredos de assinatura conforme o guia em inglês. Ao publicar uma versão no GitHub Releases, o fluxo anexa o `screen-density-helper.apk` assinado. Use a mesma chave de assinatura nas atualizações.
+O APK de depuração fica em `app/build/outputs/apk/debug/app-debug.apk`. Atualize `versionCode` e `versionName` e configure os segredos de assinatura conforme o guia em inglês. Ao publicar uma versão no GitHub Releases, o fluxo anexa o `screen-density-helper-<version>.apk` assinado. Use a mesma chave de assinatura nas atualizações.
 
 ```sh
 ./gradlew assembleDebug

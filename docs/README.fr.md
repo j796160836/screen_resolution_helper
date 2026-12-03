@@ -42,7 +42,7 @@ Le curseur règle la densité par pas de 10 DPI, les boutons ± par pas de 1 DPI
 
 ## Téléchargement
 
-Téléchargez le dernier APK signé, `screen-density-helper.apk`, depuis [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) ou via ce [lien direct](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Ouvrez le fichier sur l’appareil pour l’installer et, si demandé, autorisez l’installation d’applications de sources inconnues. Vous pouvez aussi l’installer depuis un ordinateur avec `adb install screen-density-helper.apk`.
+Téléchargez le dernier APK signé, `screen-density-helper-<version>.apk`, depuis [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest). Ouvrez le fichier sur l’appareil pour l’installer et, si demandé, autorisez l’installation d’applications de sources inconnues. Vous pouvez aussi l’installer depuis un ordinateur avec `adb install screen-density-helper-<version>.apk`. Chaque version contient aussi un fichier `.sha256` pour vérifier le téléchargement.
 
 ## Installation et autorisations
 
@@ -86,7 +86,7 @@ Après l’octroi de `WRITE_SECURE_SETTINGS` via ADB, l’application appelle pa
 
 ## Compilation et publication
 
-L’APK de débogage se trouve dans `app/build/outputs/apk/debug/app-debug.apk`. Mettez à jour `versionCode` et `versionName` et configurez les secrets de signature en suivant le guide anglais. La publication d’une version GitHub déclenche l’ajout de `screen-density-helper.apk` signé. Réutilisez la même clé de signature pour les mises à jour.
+L’APK de débogage se trouve dans `app/build/outputs/apk/debug/app-debug.apk`. Mettez à jour `versionCode` et `versionName` et configurez les secrets de signature en suivant le guide anglais. La publication d’une version GitHub déclenche l’ajout de `screen-density-helper-<version>.apk` signé. Réutilisez la même clé de signature pour les mises à jour.
 
 ```sh
 ./gradlew assembleDebug

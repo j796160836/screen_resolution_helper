@@ -40,11 +40,16 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           : "${KEYSTORE_BASE64:?Set ANDROID_KEYSTORE_BASE64}"
           : "${KEYSTORE_PASSWORD:?Set ANDROID_KEYSTORE_PASSWORD}"
           : "${KEY_ALIAS:?Set ANDROID_KEY_ALIAS}"
           : "${KEY_PASSWORD:?Set ANDROID_KEY_PASSWORD}"
+
+          version="${RELEASE_TAG#v}"
+          apk="$RUNNER_TEMP/screen-density-helper-$version.apk"
+          echo "APK_PATH=$apk" >> "$GITHUB_ENV"
 
           umask 077
           keystore="$(mktemp "$RUNNER_TEMP/android-release.XXXXXX")"
@@ -57,9 +62,10 @@ jobs:
           "$build_tools/apksigner" sign \
             --ks "$keystore" --ks-pass env:KEYSTORE_PASSWORD \
             --ks-key-alias "$KEY_ALIAS" --key-pass env:KEY_PASSWORD \
-            --out "$RUNNER_TEMP/screen-density-helper.apk" \
+            --out "$apk" \
             "$RUNNER_TEMP/app-release-aligned.apk"
-          "$build_tools/apksigner" verify "$RUNNER_TEMP/screen-density-helper.apk"
+          "$build_tools/apksigner" verify "$apk"
+          (cd "$RUNNER_TEMP" && sha256sum "$(basename "$apk")" > "$(basename "$apk").sha256")
 
       - name: Attach APK to GitHub Release
         env:
@@ -67,4 +73,4 @@ jobs:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           gh release upload --repo "$GITHUB_REPOSITORY" \
-            -- "$RELEASE_TAG" "$RUNNER_TEMP/screen-density-helper.apk"
+            -- "$RELEASE_TAG" "$APK_PATH" "$APK_PATH.sha256"

@@ -54,7 +54,7 @@
 
 ## Download
 
-Download the latest signed APK, `screen-density-helper.apk`, from [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) or with this [direct link](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk). Open the file on the device to install it, allowing installs from unknown sources if prompted. Or install it from a computer with `adb install screen-density-helper.apk`.
+Download the latest signed APK, `screen-density-helper-<version>.apk`, from [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest). Open the file on the device to install it, allowing installs from unknown sources if prompted. Or install it from a computer with `adb install screen-density-helper-<version>.apk`. Each release also has a `.sha256` file for checking the download.
 
 ## Installation
 

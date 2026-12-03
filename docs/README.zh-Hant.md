@@ -54,7 +54,7 @@
 
 ## 下載
 
-從 [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 下載最新的已簽署 APK `screen-density-helper.apk`，或使用[直接下載連結](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)。在裝置上開啟檔案即可安裝，若出現提示，請允許安裝不明來源的應用程式。也可以在電腦上執行 `adb install screen-density-helper.apk` 安裝。
+從 [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 下載最新的已簽署 APK `screen-density-helper-<version>.apk`。在裝置上開啟檔案即可安裝，若出現提示，請允許安裝不明來源的應用程式。也可以在電腦上執行 `adb install screen-density-helper-<version>.apk` 安裝。每個 Release 也附有 `.sha256` 檔，可用來驗證下載。
 
 ## 安裝
 
@@ -126,7 +126,7 @@ Root 方式與 Android 7–12 尚未測試。
 
 ## 發佈版本
 
-先在 GitHub 儲存庫的 **Settings → Secrets and variables → Actions** 依[英文版發佈說明](../README.md#publishing-a-release)設定四個簽署 Secrets。更新 `app/build.gradle.kts` 的 `versionCode` 和 `versionName`，再發佈 GitHub Release。Tag 須指向包含工作流程和版本更新的 commit。GitHub Actions 會建置、簽署並將 `screen-density-helper.apk` 附加到該 Release。後續更新請使用同一把發佈簽署金鑰。
+先在 GitHub 儲存庫的 **Settings → Secrets and variables → Actions** 依[英文版發佈說明](../README.md#publishing-a-release)設定四個簽署 Secrets。更新 `app/build.gradle.kts` 的 `versionCode` 和 `versionName`，再發佈 GitHub Release。Tag 須指向包含工作流程和版本更新的 commit。GitHub Actions 會建置、簽署並將 `screen-density-helper-<version>.apk` 附加到該 Release。後續更新請使用同一把發佈簽署金鑰。
 
 ## 授權
 

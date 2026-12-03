@@ -1,6 +1,6 @@
 # Releasing
 
-Releases are built and signed by `.github/workflows/release.yml` when a GitHub Release is **published**. The workflow attaches `screen-density-helper.apk` to that release.
+Releases are built and signed by `.github/workflows/release.yml` when a GitHub Release is **published**. The workflow attaches `screen-density-helper-<version>.apk` (the tag without its leading `v`) and a matching `.sha256` checksum file to that release.
 
 ## One-time setup
 
@@ -26,7 +26,7 @@ Always sign updates with the same key, or devices will refuse to upgrade.
    ```
 
    Drop `--prerelease` for a stable release.
-4. Watch the **Build Android release** run in the Actions tab. When it finishes, the APK appears in the release assets.
+4. Watch the **Build Android release** run in the Actions tab. When it finishes, the APK and its `.sha256` appear in the release assets.
 
 ## Notes
 

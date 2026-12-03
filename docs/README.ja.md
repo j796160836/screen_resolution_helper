@@ -42,7 +42,7 @@
 
 ## ダウンロード
 
-最新の署名済み APK `screen-density-helper.apk` を [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) または[直接ダウンロードリンク](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)から入手します。端末でファイルを開いてインストールします。確認が表示されたら提供元不明のアプリのインストールを許可してください。PC から `adb install screen-density-helper.apk` でインストールすることもできます。
+最新の署名済み APK `screen-density-helper-<version>.apk` を [GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest)から入手します。端末でファイルを開いてインストールします。確認が表示されたら提供元不明のアプリのインストールを許可してください。PC から `adb install screen-density-helper-<version>.apk` でインストールすることもできます。各リリースには、ダウンロードの確認用に `.sha256` ファイルも付いています。
 
 ## インストールと権限
 
@@ -86,7 +86,7 @@ ADB で `WRITE_SECURE_SETTINGS` を付与すると、リフレクションで非
 
 ## ビルドとリリース
 
-デバッグ APK は `app/build/outputs/apk/debug/app-debug.apk` に生成されます。`versionCode` と `versionName` を更新し、英語版の手順に従って署名用シークレットを設定します。GitHub Release を公開すると署名済みの `screen-density-helper.apk` が添付されます。更新には同じ署名鍵を使います。
+デバッグ APK は `app/build/outputs/apk/debug/app-debug.apk` に生成されます。`versionCode` と `versionName` を更新し、英語版の手順に従って署名用シークレットを設定します。GitHub Release を公開すると署名済みの `screen-density-helper-<version>.apk` が添付されます。更新には同じ署名鍵を使います。
 
 ```sh
 ./gradlew assembleDebug

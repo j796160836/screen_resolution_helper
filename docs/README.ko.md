@@ -42,7 +42,7 @@
 
 ## 다운로드
 
-[GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest) 또는 [직접 다운로드 링크](https://github.com/j796160836/screen_resolution_helper/releases/latest/download/screen-density-helper.apk)에서 서명된 최신 APK `screen-density-helper.apk`를 받습니다. 기기에서 파일을 열어 설치하고, 안내가 표시되면 출처를 알 수 없는 앱 설치를 허용합니다. 컴퓨터에서 `adb install screen-density-helper.apk`로 설치할 수도 있습니다.
+[GitHub Releases](https://github.com/j796160836/screen_resolution_helper/releases/latest)에서 서명된 최신 APK `screen-density-helper-<version>.apk`를 받습니다. 기기에서 파일을 열어 설치하고, 안내가 표시되면 출처를 알 수 없는 앱 설치를 허용합니다. 컴퓨터에서 `adb install screen-density-helper-<version>.apk`로 설치할 수도 있습니다. 각 릴리스에는 다운로드 확인용 `.sha256` 파일도 있습니다.
 
 ## 설치 및 권한
 
@@ -86,7 +86,7 @@ ADB로 `WRITE_SECURE_SETTINGS`를 부여하면 리플렉션으로 숨겨진 `IWi
 
 ## 빌드 및 배포
 
-디버그 APK는 `app/build/outputs/apk/debug/app-debug.apk`에 생성됩니다. `versionCode`와 `versionName`을 갱신하고 영어 안내에 따라 서명용 시크릿을 설정합니다. GitHub Release를 게시하면 서명된 `screen-density-helper.apk`가 첨부됩니다. 후속 업데이트에도 동일한 서명 키를 사용합니다.
+디버그 APK는 `app/build/outputs/apk/debug/app-debug.apk`에 생성됩니다. `versionCode`와 `versionName`을 갱신하고 영어 안내에 따라 서명용 시크릿을 설정합니다. GitHub Release를 게시하면 서명된 `screen-density-helper-<version>.apk`가 첨부됩니다. 후속 업데이트에도 동일한 서명 키를 사용합니다.
 
 ```sh
 ./gradlew assembleDebug
